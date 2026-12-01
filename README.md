@@ -29,7 +29,7 @@ I am currently co-building **Piloteat**, a SaaS product for restaurants. I work 
 ## Professional experience
 
 - At **N7 Consulting**, I developed Python automation for an EDF alarm system using MQTT and Modbus in a real client-project environment.
-- At **Alten Labs**, I contributed to an interactive digital twin built with Godot and Meta Quest, including real-time interaction and immersive 3D navigation.
+- At **ALTEN**, I contributed to an interactive digital twin built with Godot and Meta Quest, including real-time interaction and immersive 3D navigation.
 
 ## Education
 
