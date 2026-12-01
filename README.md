@@ -2,7 +2,7 @@
 
 Software engineer with an engineering degree from ENSEEIHT and a Master's degree in Computer Science from UQAC, building backend and full-stack applications.
 
-[Portfolio](https://a2fr.github.io/my-portfolio/) · [Projects](https://github.com/a2fr?tab=repositories)
+[Portfolio]([https://a2fr.github.io/my-portfolio/](https://alanfresco.vercel.app/)) · [Projects](https://github.com/a2fr?tab=repositories)
 
 ## Current focus
 
